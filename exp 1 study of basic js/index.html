@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp1 Study of javascript</title>
+</head>
+<body>
+    <h2>Basic of JavaScript </h2>
+
+    <script>
+        var name = "atharva";
+	var age=20;
+        document.write("<h3> Hello " + name + "</h3> ");
+	document.write("<h3> Age : " + age + "</h3> ");
+	
+	//voting 
+	 if (age < 18) {
+            document.write("<h3> You are not eligible to vote </h3> ");
+	    
+        } else {
+            document.write("<h3> You are eligible to vote</h3>");
+		
+        }
+
+	//switch case
+	let day="mon";
+	switch (day){
+		case "mon" : document.write("<h3> Starting of week</h3>");
+				console.log("Starting of week");
+		break;
+		case "wed" : document.write("<h3> Mid of week</h3>");
+				console.log("Mid of week");
+		break;
+		case  "fri" : document.write("<h3> weakend is near of week</h3>");
+				console.log("weakend is near of week");
+		break;
+		deafult  : document.write("<h3> Another day of week</h3>");
+				console.log("Another day of week");
+		break;
+		
+
+			 
+	}
+	
+	// printing even numbers
+	document.write("<h3> printing evennumbers from 1 to 30 </h3>");
+
+	for(let i=0;i<=30;i+=2){
+		document.write(i +" ");
+		
+	}
+
+	// factorial
+
+	document.write("<h3> Factorial of 5 </h3>");
+
+	let fact=1;
+	for(i=1;i<=5;i++){
+		fact=fact*i;
+	}
+	document.write("<h3> Factorial of 5 is "+fact+ "</h3>" );
+
+	
+	
+	
+
+	
+    </script>
+</body>
+</html>
